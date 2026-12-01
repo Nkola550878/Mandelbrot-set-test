@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://d1birgn5jbncp"]
+
+[ext_resource type="Shader" uid="uid://hb5fs206ihgb" path="res://Assets/Scriptes/Shaders/Mandelbrotset.gdshader" id="1_fa1pr"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fa1pr"]
+shader = ExtResource("1_fa1pr")
+
+[node name="Node2D" type="Node2D" unique_id=979825564]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1665675010]
+material = SubResource("ShaderMaterial_fa1pr")
+offset_right = 1152.0
+offset_bottom = 648.0
