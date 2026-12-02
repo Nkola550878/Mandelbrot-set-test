@@ -1,9 +1,13 @@
 [gd_scene format=3 uid="uid://d1birgn5jbncp"]
 
 [ext_resource type="Shader" uid="uid://hb5fs206ihgb" path="res://Assets/Scriptes/Shaders/Mandelbrotset.gdshader" id="1_fa1pr"]
+[ext_resource type="Script" uid="uid://chya02vewwovd" path="res://Assets/Scenes/temp.gd" id="2_sw2tt"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_fa1pr"]
 shader = ExtResource("1_fa1pr")
+shader_parameter/size = Vector2(1152, 648)
+shader_parameter/position = Vector2(576, 324)
+shader_parameter/scale = 2.0
 
 [node name="Node2D" type="Node2D" unique_id=979825564]
 
@@ -11,3 +15,4 @@ shader = ExtResource("1_fa1pr")
 material = SubResource("ShaderMaterial_fa1pr")
 offset_right = 1152.0
 offset_bottom = 648.0
+script = ExtResource("2_sw2tt")
